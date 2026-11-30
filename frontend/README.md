@@ -1,16 +1,88 @@
-# React + Vite
+# To-Do List App – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+This is the frontend part of a To-Do List Application developed using React.js. It provides a simple and user-friendly interface to manage daily tasks.
 
-Currently, two official plugins are available:
+The frontend communicates with the backend REST APIs to perform different task operations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Axios
+- Vite
 
-## React Compiler
+## Features
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed or pending
+- Search tasks
+- Filter tasks by All, Pending and Completed
+- Responsive user interface
+- Display tasks stored in the database
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
+```text
+frontend/
+├── src/
+│   ├── components/
+│   │   ├── TaskForm.jsx
+│   │   ├── TaskList.jsx
+│   │   └── TaskItem.jsx
+│   ├── services/
+│   │   └── taskApi.js
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+2. Open the frontend folder.
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Create a `.env` file in the frontend folder:
+
+```env
+VITE_API_URL=https://task-33-d6tc.onrender.com/api/tasks
+```
+
+5. Start the development server:
+
+```bash
+npm run dev
+```
+
+The frontend will run at:
+
+`http://localhost:5173`
+
+## Build for Production
+
+Run the following command:
+
+```bash
+npm run build
+```
+
+## Live Application
+
+Frontend Live URL: Add your Render frontend URL here.
+
+## Backend Integration
+
+The frontend uses Axios to communicate with the Node.js and Express.js backend APIs.
+
+## Author
+Developed as a To-Do List App project.
